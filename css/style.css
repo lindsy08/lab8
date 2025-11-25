@@ -1,0 +1,35 @@
+.img.cisiet {
+    position: relative;
+    display: inline-block; /* El div se ajusta al tamaño de la imagen */
+}
+
+.img.cisiet img {
+    display: block; /* elimina espacios debajo de la imagen */
+    width: 100%; /* o el tamaño que necesites */
+}
+
+/* Texto centrado EXACTAMENTE sobre la imagen */
+.img.cisiet .texto-encima {
+    position: absolute;
+    top: 50%;           
+    left: 50%;
+    transform: translate(-50%, -50%);  /* Esto asegura el centrado real */
+    
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black; /* opcional, para que se vea mejor */
+}
+
+h1, h2{
+    text-align: center;
+}
+
+.parrafo-centro {
+    max-width: 800px;   
+    margin: 0 auto;     
+    text-align: center; 
+    line-height: 1.6;   
+    font-size: 18px;    
+}
+
